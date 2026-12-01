@@ -1,6 +1,6 @@
 ---
 publish_at: 2026-12-01T09:00:00+01:00
-status: ready
+status: published
 link: https://phinance.pl
 ---
 ✈️ Wyjazd za granicę: lista kontrolna ubezpieczeniowa
