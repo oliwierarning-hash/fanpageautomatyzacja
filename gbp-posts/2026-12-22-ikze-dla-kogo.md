@@ -1,6 +1,6 @@
 ---
 publish_at: 2026-12-22T09:00:00+01:00
-status: ready
+status: published
 link: https://phinance.pl
 ---
 IKZE: dla kogo tak, a dla kogo nie? 🧾
