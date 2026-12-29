@@ -1,6 +1,6 @@
 ---
 publish_at: 2026-12-29T09:00:00+01:00
-status: ready
+status: published
 link: https://phinance.pl
 ---
 Obligacje skarbowe: bezpieczne oszczędzanie od 100 zł 🇵🇱
